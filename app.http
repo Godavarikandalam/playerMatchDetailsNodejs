@@ -1,0 +1,19 @@
+GET http://localhost:3000/players/
+###
+
+GET http://localhost:3000/players/3/
+###
+
+PUT http://localhost:3000/players/2
+###
+
+GET http://localhost:3000/matches/3
+###
+
+GET http://localhost:3000/players/5/matches
+###
+
+GET http://localhost:3000/matches/2/players
+###
+
+GET http://localhost:3000/players/3/playerScores
